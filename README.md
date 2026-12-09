@@ -18,6 +18,8 @@ https://github.com/fanzining1234/cifar10-git-practice
 | `cifar10_tutorial.ipynb` | PyTorch Tutorials《Training a Classifier》原始笔记本，已在 Jupyter 中逐格运行并保存执行输出 |
 | `LICENSE` | PyTorch Tutorials 仓库的 BSD 3-Clause 许可证，原样保留 |
 | `notes.md` | 实验记录，随运行结果与网页端追加的错例记录更新 |
+| `cifar_net.pt` | 训练后的模型权重（251 KB），供复算测试集准确率 |
+| `.gitignore` | 排除 `data/` 数据集与缓存，避免把 163 MB 数据提交进仓库 |
 
 ## 运行环境
 
