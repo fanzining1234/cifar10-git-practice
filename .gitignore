@@ -1,0 +1,8 @@
+# 数据集不纳入版本管理（作业要求：提交压缩包需排除数据集）
+data/
+*.tar.gz
+
+# Python / Jupyter 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
