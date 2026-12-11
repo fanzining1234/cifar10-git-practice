@@ -1,0 +1,106 @@
+{
+  "device": "cuda",
+  "torch": "2.6.0+cu124",
+  "weight": "cifar_net.pt（第一课 2 轮训练）",
+  "full_acc": 53.98,
+  "base_1000": 566,
+  "budget": [
+    {
+      "eps": 0,
+      "correct": 566,
+      "acc": 56.6,
+      "broke": 0,
+      "rate": 0.0
+    },
+    {
+      "eps": 2,
+      "correct": 315,
+      "acc": 31.5,
+      "broke": 251,
+      "rate": 44.35
+    },
+    {
+      "eps": 4,
+      "correct": 180,
+      "acc": 18.0,
+      "broke": 386,
+      "rate": 68.2
+    },
+    {
+      "eps": 8,
+      "correct": 43,
+      "acc": 4.3,
+      "broke": 523,
+      "rate": 92.4
+    }
+  ],
+  "random_dir": {
+    "correct": 557,
+    "broke": 21
+  },
+  "grad_dir": {
+    "correct": 43,
+    "broke": 523
+  },
+  "triplet": {
+    "idx": 15,
+    "true": "ship",
+    "p0": "ship",
+    "l0": 1.379,
+    "p1": "truck",
+    "l1": 3.092,
+    "dmax": 8.0
+  },
+  "still_ok": {
+    "idx": 60,
+    "true": "horse",
+    "p0": "horse",
+    "l0": 0.258,
+    "p1": "horse",
+    "l1": 1.17
+  },
+  "targeted": [
+    {
+      "eps": 2,
+      "fgsm": 12.0,
+      "iter5": 13.4
+    },
+    {
+      "eps": 4,
+      "fgsm": 22.9,
+      "iter5": 28.8
+    },
+    {
+      "eps": 8,
+      "fgsm": 39.6,
+      "iter5": 59.2
+    },
+    {
+      "eps": 16,
+      "fgsm": 51.3,
+      "iter5": 86.7
+    }
+  ],
+  "compare": [
+    {
+      "eps": 2,
+      "untargeted": 68.5,
+      "targeted": 12.0
+    },
+    {
+      "eps": 4,
+      "untargeted": 82.0,
+      "targeted": 22.9
+    },
+    {
+      "eps": 8,
+      "untargeted": 95.7,
+      "targeted": 39.6
+    },
+    {
+      "eps": 16,
+      "untargeted": 99.4,
+      "targeted": 51.3
+    }
+  ]
+}
