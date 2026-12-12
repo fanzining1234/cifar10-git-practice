@@ -17,7 +17,7 @@ https://github.com/fanzining1234/cifar10-git-practice
 |---|---|
 | `cifar10_tutorial.ipynb` | PyTorch Tutorials《Training a Classifier》原始笔记本，已在 Jupyter 中逐格运行并保存执行输出 |
 | `LICENSE` | PyTorch Tutorials 仓库的 BSD 3-Clause 许可证，原样保留 |
-| `notes.md` | 实验记录，随运行结果与网页端追加的错例记录更新 |
+| `notes.md` | 实验记录：网络与训练配置、形状链、两轮损失、逐类准确率、错例与课件参考值对照 |
 | `cifar_net.pt` | 训练后的模型权重（251 KB），供复算测试集准确率 |
 | `.gitignore` | 排除 `data/` 数据集与缓存，避免把 163 MB 数据提交进仓库 |
 | `cifar10_fgsm.ipynb` | 第二次课：FGSM 对抗样本实验（D1–D8 + 有目标攻击），已执行并保存输出 |
